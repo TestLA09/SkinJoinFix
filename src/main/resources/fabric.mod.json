@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "skinjoinfix",
+  "version": "1.0.0",
+  "name": "Skin Join Fix for Fabric 26.3",
+  "description": "Unofficial fix for SkinsRestorer 15.12.6 issue 2162. Preserves all update notices. Remove before upgrading.",
+  "license": "GPL-3.0-only",
+  "contact": {
+    "sources": "https://github.com/TestLA09/SkinJoinFix",
+    "issues": "https://github.com/TestLA09/SkinJoinFix/issues"
+  },
+  "environment": "server",
+  "mixins": ["skinjoinfix.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "=26.3",
+    "java": ">=25",
+    "skinsrestorer": "=15.12.6"
+  }
+}

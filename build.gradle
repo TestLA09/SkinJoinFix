@@ -1,0 +1,11 @@
+plugins { id 'base' }
+
+def server = providers.gradleProperty('serverDir')
+tasks.register('buildMod', Exec) {
+    description = 'Run the offline JDK 25 build using -PserverDir=/path/to/fabric-server'
+    doFirst {
+        if (!server.isPresent()) throw new GradleException('Pass -PserverDir=/path/to/fabric-server')
+        commandLine 'java', 'Build.java', file(server.get()).absolutePath
+    }
+}
+tasks.named('assemble') { dependsOn 'buildMod' }
