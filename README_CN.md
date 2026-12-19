@@ -8,7 +8,10 @@
 
 | 下载 | 进服恢复已保存的皮肤 | 管理员进服时的版本更新提示 |
 | --- | --- | --- |
+| [v1.1.0](https://github.com/TestLA09/SkinJoinFix/releases/download/v1.1.0/SkinJoinFix-1.1.0-26.3-SR15.12.6.jar) | 支持 | 隐藏 |
 | [v1.0.0](https://github.com/TestLA09/SkinJoinFix/releases/download/v1.0.0/SkinJoinFix-1.0.0-26.3-SR15.12.6.jar) | 支持 | 保留 |
+
+**v1.1.0 会隐藏所有 SkinsRestorer 进服版本提醒**，包括今后可能发布的兼容更新。后台检查、控制台输出与其他聊天消息照常保留。请留意[上游发布页](https://github.com/SkinsRestorer/SkinsRestorer/releases)。
 
 ## 安装与卸载
 

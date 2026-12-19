@@ -9,7 +9,10 @@ Use it if a saved skin appears after `/skin update` but disappears again on reco
 
 | Download | Saved skins on join | Admin update message on join |
 | --- | --- | --- |
+| [v1.1.0](https://github.com/TestLA09/SkinJoinFix/releases/download/v1.1.0/SkinJoinFix-1.1.0-26.3-SR15.12.6.jar) | Restored | Hidden |
 | [v1.0.0](https://github.com/TestLA09/SkinJoinFix/releases/download/v1.0.0/SkinJoinFix-1.0.0-26.3-SR15.12.6.jar) | Restored | Kept |
+
+**v1.1.0 hides the SkinsRestorer version warning at every login**, including future releases. Background update checks, console output and other chat notices stay enabled. Check [upstream releases](https://github.com/SkinsRestorer/SkinsRestorer/releases) for updates.
 
 ## Install
 
